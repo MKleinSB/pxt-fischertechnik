@@ -120,7 +120,7 @@ namespace fischertechnik {
     * @param pin to be checked
     * @param value high 1 or low 0 
     */
-    //% blockId="ftdigitalWritePin" color="#FF0000" block="digital write pin %ftpin| to %wert"
+    //% blockId="ftdigitalWritePin" color="#FF0000" block="digital write pin %ftpin| to %value"
     //% ftpin.fieldEditor="gridpicker" ftpin.fieldOptions.columns=3
     //% weight=93 blockGap=8
     //% value.min=0 value.max=1
@@ -159,7 +159,7 @@ namespace fischertechnik {
     /**
      * Write a comment in MakeCode
      */
-    //% blockId="comment" block="comment %leerstring"
+    //% blockId="comment" block="comment %text"
     export function comment(text: string): void {
     }
 
