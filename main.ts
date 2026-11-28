@@ -136,7 +136,7 @@ namespace fischertechnik {
     * Do something when one of the pins is pressed.
     * @param pin to be checked
     */
-    //% blockId="OnPinPressed" block="on switch %switchPins | pressed"
+    //% blockId="OnPinPressed" block="on switch %ftpin | pressed"
     //% ftpin.fieldEditor="gridpicker" ftpin.fieldOptions.columns=2
     //% weight=82 blockGap=8
     export function OnPinPressed(ftpin: switchPins, handler: Action) {
@@ -149,7 +149,7 @@ namespace fischertechnik {
     * Do something when one of the pins is released.
     * @param pin to be checked
     */
-    //% blockId="OnPinReleased" block="on switch %ftIN | released"
+    //% blockId="OnPinReleased" block="on switch %ftpin | released"
     //% ftpin.fieldEditor="gridpicker" ftpin.fieldOptions.columns=3
     //% weight=81 blockGap=8
     export function OnPinReleased(ftpin: switchPins, handler: Action) {
