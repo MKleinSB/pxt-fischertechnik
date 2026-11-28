@@ -110,6 +110,7 @@ namespace fischertechnik {
     //% blockId="PinIsReleased" block="switch %ftpin|released"
     //% ftpin.fieldEditor="gridpicker" ftpin.fieldOptions.columns=3
     //% weight=94 blockGap=8
+    //% ftpin.defl=ftIN.I1
     export function PinIsReleased(ftpin: ftIN): boolean {
         const pin2 = <DigitalPin><number>ftpin;
         return pins.digitalReadPin(pin2) == 1;
