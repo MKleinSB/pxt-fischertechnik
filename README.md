@@ -11,7 +11,13 @@ My projects for Calliope mini: https://www.hackster.io/MKlein
 | :----------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------: |
 |                                            _Fischertechnik Motorblocks_                                            |                                   _Event and Pinblocks_                                   |
 
+## How to use this extension
 
+Go to http://makecode.microbit.org and add a new project. In the project, select settings (gearwheel symbol) > Extensions > paste github address to "Search or enter project URL..."-field.
+
+## Known issues
+
+Does not block cross-usage of pins between IO and LED array.
 
 ## License
 
